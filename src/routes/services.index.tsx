@@ -47,7 +47,7 @@ export const Route = createFileRoute("/services/")({
         },
         { property: "og:type", content: "website" },
         { property: "og:url", content: `${SITE_URL}/services` },
-        { property: "og:image", content: `${SITE_URL}/og-image.jpg` },
+        { property: "og:image", content: `${SITE_URL}/og.jpg` },
         { property: "og:site_name", content: "Radionyx Geospatial Solutions" },
         { name: "twitter:card", content: "summary_large_image" },
         { name: "twitter:title", content: "GIS Services in Zimbabwe | Radionyx" },
@@ -55,7 +55,7 @@ export const Route = createFileRoute("/services/")({
           name: "twitter:description",
           content: "Explore professional GIS, mapping, remote sensing, environmental and spatial analysis services across Zimbabwe.",
         },
-        { name: "twitter:image", content: `${SITE_URL}/og-image.jpg` },
+        { name: "twitter:image", content: `${SITE_URL}/og.jpg` },
       ],
       links: [{ rel: "canonical", href: `${SITE_URL}/services` }],
     };

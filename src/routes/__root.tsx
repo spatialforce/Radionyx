@@ -1,4 +1,4 @@
-import { createRootRoute, HeadContent, Outlet, Scripts } from "@tanstack/react-router";
+import { createRootRoute, HeadContent, Outlet } from "@tanstack/react-router";
 import { AuthProvider } from "@/lib/auth/provider";
 import { PreviewHostBridge } from "@/components/preview-host-bridge";
 import { SiteHeader } from "@/components/SiteHeader";
@@ -41,22 +41,17 @@ export const Route = createRootRoute({
 
 function RootLayout() {
   return (
-    <html lang="en" suppressHydrationWarning>
-      <head>
-        <HeadContent />
-      </head>
-      <body className="bg-paper text-ink antialiased">
-        <PreviewHostBridge />
-        <AuthProvider>
-          <SiteHeader />
-          <main className="w-full">
-            <Outlet />
-          </main>
-          <Footer />
-        </AuthProvider>
-        <Scripts />
-      </body>
-    </html>
+    <>
+      <HeadContent />
+      <PreviewHostBridge />
+      <AuthProvider>
+        <SiteHeader />
+        <main className="w-full">
+          <Outlet />
+        </main>
+        <Footer />
+      </AuthProvider>
+    </>
   );
 }
 
